@@ -14,7 +14,11 @@ export default function Skills() {
         <div className="skills__grid">
           {skills.map((s) => (
             <div key={s.name} className="card skill">
-              <span className="skill__emoji">{s.emoji}</span>
+              {s.logo ? (
+                <img src={s.logo} alt={s.name} className="skill__logo-img" />
+              ) : (
+                <span className="skill__emoji">{s.emoji}</span>
+              )}
               <span className="skill__name">{s.name}</span>
             </div>
           ))}

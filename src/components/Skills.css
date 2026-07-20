@@ -22,6 +22,17 @@
   transform: scale(1.15) rotate(-5deg);
 }
 
+.skill__logo-img {
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+  filter: brightness(0) invert(1) drop-shadow(0 0 10px rgba(90, 247, 142, 0.15));
+  transition: transform 0.25s var(--ease);
+}
+.skill:hover .skill__logo-img {
+  transform: scale(1.15) rotate(-5deg);
+}
+
 .skill__name {
   font-family: var(--font-mono);
   font-size: 0.9rem;

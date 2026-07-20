@@ -25,13 +25,14 @@ export const profile = {
   },
 }
 
-// Skills displayed in the grid. { emoji, name }
+// Skills displayed in the grid. { emoji, name, logo }
 export const skills = [
   { emoji: '🐍', name: 'Python' },
   { emoji: '🗄️', name: 'SQL' },
   { emoji: '📊', name: 'Power BI' },
   { emoji: '📈', name: 'Excel' },
-  { emoji: '🐬', name: 'MySQL' },
+  { logo: 'https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mysql.svg', name: 'MySQL' },
+  { logo: 'https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tableau.svg', name: 'Tableau' },
   { emoji: '🔀', name: 'Git' },
   { emoji: '🐙', name: 'GitHub' },
   { emoji: '⚙️', name: 'n8n' },
@@ -46,9 +47,23 @@ export const skills = [
 // Clicking the thumbnail opens the full image in a lightbox.
 export const projects = [
   {
+    title: 'Swiggy Restaurant Intelligence Analysis',
+    description:
+      'Built an end-to-end data analytics solution using Python (Pandas), MySQL, and Power BI. Cleaned and transformed 100K+ restaurant records, solved 30 real-world business questions using SQL, and developed an interactive dashboard to analyze pricing, ratings, cuisines, offers, and location-wise trends.',
+    tags: ['Python', 'Pandas', 'MySQL', 'Power BI', 'SQL'],
+    image: '/Projects/swiggy_dashboard.PNG',
+  },
+  {
+    title: 'Interactive Sales Dashboard (Microsoft Excel)',
+    description:
+      'Designed a dynamic sales dashboard in Excel using Pivot Tables, Pivot Charts, Slicers, and KPI cards to visualize sales performance, customer insights, product categories, payment methods, and city-wise analysis for data-driven decision-making.',
+    tags: ['Excel', 'Pivot Tables', 'Data Visualization'],
+    image: '/Projects/interactive_sales_dashboard_excel.PNG',
+  },
+  {
     title: 'Hair and Scalp Disease Detection',
     description:
-      'Developed a hair and scalp disease classification system using deep learning models and explainable image diagnostics',
+      'Built a deep learning image classifier (CNN) for multi-class hair and scalp disease detection. Applied image preprocessing, model training, and evaluation for accurate disease classification',
     tags: ['Python', 'Machine Learning', 'CNN'],
     image: '/Projects/hair-disease.png',
   },
@@ -72,6 +87,18 @@ export const projects = [
 // `image` is a path under /public and is shown as a thumbnail.
 // Clicking the thumbnail opens the full image in a new tab.
 export const certificates = [
+  {
+    title: 'Tata Data Visualisation: Empowering Business with Effective Insights Job Simulation',
+    issuer: 'Forage',
+    year: '2026',
+    image: '/Certification Images/Tata Data Visualiztion Certificate_page-0001.jpg',
+  },
+  {
+    title: 'Deloitte Australia Data Analytics Job Simulation',
+    issuer: 'Forage',
+    year: '2026',
+    image: '/Certification Images/Deloitee Data Analytics Job Simulation.jpg',
+  },
   {
     title: 'AI Dashboard Workshop',
     issuer: 'Skill Nation · Mr. Hardik Raja (Microsoft Certified Expert)',
