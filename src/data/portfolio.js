@@ -10,11 +10,7 @@ export const profile = {
   tagline: 'Transforming Data into Insights',
   status: 'Available for opportunities',
   // bio for the About section
-  bio: `I'm an Electronics & Communication Engineering student with a deep
-  fascination for data, code, and the circuits that connect them. From
-  building deep-learning models to crafting dashboards that turn raw
-  numbers into stories, I love sitting at the intersection of hardware
-  thinking and software craft.`,
+  bio: `I am an Electronics & Communication Engineering student transitioning my analytical and problem-solving skills into Data Analytics. I specialize in turning complex, raw datasets into clear, actionable business stories through interactive dashboards (Power BI, Tableau, Excel) and relational database querying (SQL/MySQL). With a strong foundation in Python for data manipulation and machine learning, I am eager to leverage my technical expertise and business-centric analytics mindset to drive data-driven decision-making.`,
   interests: ['Data Analytics', 'AI & Deep Learning', 'Python & Automation'],
   // social / contact links
   socials: {
@@ -47,11 +43,25 @@ export const skills = [
 // Clicking the thumbnail opens the full image in a lightbox.
 export const projects = [
   {
+    title: 'Supply Chain Performance Dashboard | Power BI',
+    description:
+      'Built an interactive Power BI dashboard to monitor supply chain performance, analyze supplier delays, shipment distribution, lead times, delivery efficiency, fill rates, and defect rates. The project uses Power Query for data transformation and DAX for KPI calculations, with interactive slicers enabling users to explore performance across suppliers, countries, warehouses, product categories, and shipping modes.',
+    tags: ['Power BI', 'DAX', 'Power Query', 'Data Analysis'],
+    image: '/Projects/supply_chain_dashboard.PNG',
+  },
+  {
     title: 'Swiggy Restaurant Intelligence Analysis',
     description:
       'Built an end-to-end data analytics solution using Python (Pandas), MySQL, and Power BI. Cleaned and transformed 100K+ restaurant records, solved 30 real-world business questions using SQL, and developed an interactive dashboard to analyze pricing, ratings, cuisines, offers, and location-wise trends.',
     tags: ['Python', 'Pandas', 'MySQL', 'Power BI', 'SQL'],
     image: '/Projects/swiggy_dashboard.PNG',
+  },
+  {
+    title: 'Zepto Inventory Analysis Dashboard | MySQL & Power BI',
+    description:
+      'Developed an interactive Power BI dashboard and SQL analysis for Zepto inventory data to visualize pricing, discounts, stock availability, and category insights.',
+    tags: ['Power BI', 'DAX', 'SQL'],
+    image: '/Projects/zepto-dashboard.png',
   },
   {
     title: 'Interactive Sales Dashboard (Microsoft Excel)',
@@ -66,13 +76,6 @@ export const projects = [
       'Built a deep learning image classifier (CNN) for multi-class hair and scalp disease detection. Applied image preprocessing, model training, and evaluation for accurate disease classification',
     tags: ['Python', 'Machine Learning', 'CNN'],
     image: '/Projects/hair-disease.png',
-  },
-  {
-    title: 'Zepto Inventory Analysis Dashboard | MySQL & Power BI',
-    description:
-      'Developed an interactive Power BI dashboard and SQL analysis for Zepto inventory data to visualize pricing, discounts, stock availability, and category insights.',
-    tags: ['Power BI', 'DAX', 'SQL'],
-    image: '/Projects/zepto-dashboard.png',
   },
   {
     title: 'Log Analyser Using Python',

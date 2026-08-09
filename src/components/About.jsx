@@ -49,8 +49,9 @@ export default function About() {
                 <span className="str">"SQL"</span>]
                 {'\n    '}
                 self.tools = [<span className="str">"Power BI"</span>,{' '}
-                <span className="str">"Excel"</span>,{' '}
-                <span className="str">"Git"</span>]
+                <span className="str">"Tableau"</span>,{' '}
+                <span className="str">"MySQL"</span>,{' '}
+                <span className="str">"Excel"</span>]
                 {'\n    '}
                 self.learning ={' '}
                 <span className="str">"Deep Learning"</span>
